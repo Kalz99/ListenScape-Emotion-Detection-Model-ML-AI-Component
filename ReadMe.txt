@@ -1,0 +1,9 @@
+The emotion detection model in this repository was developed as part of the ListenScape Android application. The purpose of the model is to classify human emotions into seven categories- Anger, Disgust, Fear, Happy, Sad, Surprise, and Neutral using images of the user’s face. By recognizing the emotional tone visually, the system can offer more personalized and supportive experiences within the application.
+
+For training the model, a publicly available dataset of face images representing the seven emotion categories was used. To avoid overfitting and ensure reliable performance, the dataset was split using a cross-validation approach where 90% of the images were used for training and 10% were used for testing. After training for 25 epochs, the model achieved a training accuracy of 75% and a validation accuracy of 77%, indicating that it generalized well and performs consistently on new face images.
+
+During training, the accuracy and loss curves showed healthy learning behavior. Accuracy increased rapidly during the first few epochs and then stabilized, with training and validation accuracy staying closely aligned, suggesting minimal overfitting. The loss decreased sharply in early epochs and stabilized afterward, indicating the model captured meaningful patterns without memorizing the data. To further improve generalization, image data augmentation was applied using the Keras ImageDataGenerator class, generating transformed images such as rotations, shifts, zooms, and flips. These augmented samples helped the model learn to recognize emotions under varied conditions.
+
+Note: The trained model file (.h5) is not included in this repository due to file size restrictions on GitHub. Users who wish to use the pre-trained model can download it from 
+
+https://drive.google.com/file/d/1Vc25n1Gq7hXpUGnwEKC1X2fX7AWSeLh6/view?usp=sharing
